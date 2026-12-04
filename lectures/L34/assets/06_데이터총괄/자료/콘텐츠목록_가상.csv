@@ -1,0 +1,14 @@
+콘텐츠ID,이름,채널,형식,유료여부,발행_시작일,연결상품,utm_source,utm_medium,utm_campaign
+C01,SQLD 조인 1분 정리,유튜브,쇼츠,무료,2026-10-06,SQLD,youtube,video,shorts_term
+C02,SQLD 2주 벼락치기 계획표,블로그,글,무료,2026-10-08,SQLD,naver_blog,blog,sqld_plan
+C03,SQLD 종합반 첫 강의 데이터 모델링,유튜브,강의,무료,2026-09-15,SQLD,youtube,video,sqld_full
+C04,SQLD 시험 준비 체크리스트,뉴스레터,메일,무료,2026-10-15,SQLD,newsletter,email,nl_sqld_check
+C05,최종모의고사 행사가 안내(매주 화 발송),이메일,메일,무료,2026-10-27,전체,crm,email,promo_final
+C06,컴활2급 실기 함수 TOP10,인스타그램,카드뉴스,무료,2026-10-10,컴활,instagram,social,card_c2
+C07,컴활1급 액세스 독학 순서,블로그,글,무료,2026-10-01,컴활,naver_blog,blog,c1_access
+C08,비전공자 SQLD 합격 후기,스레드,글,무료,2026-11-05,SQLD,threads,social,review_sqld
+C09,컴활 VLOOKUP 30초,유튜브,쇼츠,무료,2026-10-14,컴활,youtube,video,shorts_c
+P01,검색광고 브랜드(잼패스),네이버 검색광고,광고,유료,2026-06-01,전체,naver,cpc,브랜드_잼패스
+P02,검색광고 SQLD 일반,네이버 검색광고,광고,유료,2026-09-01,SQLD,naver,cpc,SQLD_일반
+P03,메타 SQLD 전환 광고,메타,광고,유료,2026-10-12,SQLD,meta,paid_social,SQLD_접수시즌_전환
+P04,구글 컴활2급 검색광고,구글,광고,유료,2026-09-01,컴활,google,cpc,컴활2급_검색

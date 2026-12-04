@@ -1,0 +1,22 @@
+발행일,제목,대표키워드,경로,최근30일조회,검색유입비율(%),평균체류(초)
+2026-03-10,SQLD 시험 일정 총정리 2026,SQLD 시험일정,/blog/sqld-schedule-2026,4980,88,165
+2026-03-24,SQLD 독학 4주 완성 계획표 (비전공자용),SQLD 독학,/blog/sqld-self-study-4weeks,6420,91,117
+2026-04-07,"SQLD 합격률과 난이도, 숫자로 보기",SQLD 난이도,/blog/sqld-difficulty,1685,55,156
+2026-04-21,SQLD 1과목 데이터 모델링 핵심 용어 20개,SQLD 데이터 모델링,/blog/sqld-modeling-terms,1329,69,90
+2026-05-05,조인 4종류 그림으로 이해하기,SQLD 조인,/blog/sqld-join,984,72,80
+2026-05-19,윈도우 함수 RANK·DENSE_RANK·ROW_NUMBER 차이,SQLD 윈도우 함수,/blog/sqld-window-function,1791,67,113
+2026-06-02,SQLD 기출 회독법: 외우지 말고 채점하기,SQLD 기출,/blog/sqld-past-exam-method,1740,85,185
+2026-06-16,DBeaver 설치부터 첫 쿼리까지 10분,DBeaver 설치,/blog/dbeaver-setup,2310,68,110
+2026-06-30,SQLD 시험 전날 체크리스트,SQLD 시험 준비물,/blog/sqld-day-before,644,62,83
+2026-07-14,SQLD 합격 후 다음 자격증은? SQLP·ADsP 비교,SQLD 다음 자격증,/blog/after-sqld,527,59,199
+2026-07-28,컴활 2급 필기 2주 합격 계획,컴활 2급 필기,/blog/cl2-written-2weeks,1509,57,168
+2026-08-11,컴활 2급 실기 함수 30개 정리,컴활 2급 실기 함수,/blog/cl2-practical-functions,508,84,144
+2026-08-25,컴활 2급 실기 채점 기준과 감점 포인트,컴활 2급 실기 채점,/blog/cl2-grading,719,76,127
+2026-09-08,컴활 1급 액세스 처음 하는 사람을 위한 안내,컴활 1급 액세스,/blog/cl1-access-start,1786,80,177
+2026-09-22,컴활 1급 실기 시간 배분 전략,컴활 1급 실기,/blog/cl1-time,479,79,138
+2026-10-06,"직장인 자격증 공부, 퇴근 뒤 1시간 루틴",직장인 자격증 공부,/blog/worker-routine,729,67,141
+2026-10-20,비전공 취준생 IT 자격증 고르는 법,비전공 IT 자격증,/blog/choose-cert,999,80,81
+2026-11-03,"정보처리기사 실기 준비, 지금 무엇부터",정보처리기사 실기,/blog/jg-practical-start,708,77,71
+2026-11-10,SQLD 서브쿼리 유형 정리,SQLD 서브쿼리,/blog/sqld-subquery,1142,56,166
+2026-11-17,해설북에 펜으로 풀고 채점하는 법,해설북 활용,/blog/solve-with-pen,1307,59,76
+2026-11-24,컴활 2급 겨울방학 3주 계획,컴활 2급 독학,/blog/cl2-winter-3weeks,784,68,98

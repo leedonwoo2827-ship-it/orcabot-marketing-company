@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>유튜브 썸네일 틀 (XAMpass, 1280x720)</title>
+<!--
+  크리에이티브팀 썸네일 틀. 이 파일은 고치지 않는다. 결과 폴더에 복사해서 쓴다.
+  규격: 1280x720 (16:9). 색과 글꼴은 비주얼가이드.md 를 따른다. 문구 글자는 72px 이상.
+  오른쪽 아래(재생 시간 표시가 얹히는 자리)에는 글자를 두지 않는다. 점선 상자로 표시해 두었다.
+  점선 상자(.safe)와 LOGO 자리 표시는 작업용 표시다. 최종 이미지로 캡처하기 전에 지운다.
+  아래쪽에 같은 썸네일을 1/4 크기(320x180)로 줄인 미리보기가 나온다. 휴대폰 목록에서 읽히는지 이것으로 본다.
+  사진 자리는 회색 상자다. 보유 사진 파일 이름이나 생성 프롬프트를 상자 안에 적는다.
+  이미지 생성 도구 API를 연결하면 SKILL 마지막 단계에 붙인다.
+-->
+<style>
+  :root { --navy-900:#0f2440; --navy-700:#1e3a5f; --gold-500:#c9a861; --gold-100:#f5ecd9; --white:#ffffff; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { background:#8a8a8a; font-family:"Pretendard","Pretendard Variable","Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+         display:flex; flex-direction:column; align-items:center; gap:32px; padding:32px 0; }
+  .thumb { width:1280px; height:720px; position:relative; overflow:hidden; background:var(--navy-900); color:var(--white); }
+  .thumb .photo { position:absolute; right:0; top:0; width:560px; height:720px; background:#5b6472;
+                  display:flex; align-items:center; justify-content:center; padding:40px; text-align:center;
+                  font-size:22px; color:#e8e8e8; line-height:1.5; }
+  .thumb .text { position:absolute; left:72px; top:96px; width:680px; }
+  .thumb .kicker { display:inline-block; background:var(--gold-500); color:var(--navy-900); font-size:40px; font-weight:800;
+                   padding:8px 24px; border-radius:8px; margin-bottom:32px; }
+  .thumb h1 { font-size:112px; font-weight:800; line-height:1.12; letter-spacing:-3px; }
+  .thumb h1 .em { color:var(--gold-500); }
+  .thumb .logo-slot { position:absolute; left:72px; bottom:56px; width:120px; height:44px; border:2px dashed rgba(255,255,255,.35);
+                      font-size:18px; display:flex; align-items:center; justify-content:center; opacity:.6; }
+  .thumb .safe { position:absolute; right:16px; bottom:16px; width:200px; height:72px; border:3px dashed #ff5a5a;
+                 color:#ff5a5a; font-size:16px; display:flex; align-items:center; justify-content:center; }
+  .preview-wrap { width:320px; height:180px; overflow:hidden; outline:1px solid #555555; }
+  .preview-wrap .thumb { transform:scale(.25); transform-origin:0 0; }
+  .label { color:#fff; font-size:18px; }
+</style>
+</head>
+<body>
+
+<div class="label">원본 1280×720</div>
+<section class="thumb" id="t">
+  <div class="photo">{사진 자리: 보유 사진 파일 이름 또는 생성 프롬프트}</div>
+  <div class="text">
+    <div class="kicker">{작은 꼬리표, 6자 이내}</div>
+    <h1>{문구 첫 줄}<br><span class="em">{강조 줄}</span></h1>
+  </div>
+  <div class="logo-slot">LOGO</div>
+  <div class="safe">재생시간 자리(글자 금지)</div>
+</section>
+
+<div class="label">미리보기 320×180 (휴대폰 목록 크기 확인용)</div>
+<div class="preview-wrap">
+  <section class="thumb">
+    <div class="photo">{사진 자리}</div>
+    <div class="text">
+      <div class="kicker">{작은 꼬리표}</div>
+      <h1>{문구 첫 줄}<br><span class="em">{강조 줄}</span></h1>
+    </div>
+  </section>
+</div>
+
+</body>
+</html>

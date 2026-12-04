@@ -1,0 +1,381 @@
+회원ID,가입일,utm_source,utm_medium,utm_campaign,응시예정시험,응시예정월,직군,본영상수,펜풀이횟수,장바구니_미결제수,결제건수,누적결제액,마지막접속일,수신동의_이메일,수신동의_문자,야간수신동의
+M10003,2026-02-25,youtube,shorts,term_shorts,정보처리기사,2026-08,직장인,8,0,0,0,0,2026-07-10,N,N,N
+M10006,2026-11-08,naver,cpc,sqld_search,SQLD,2027-02,미응답,5,4,0,0,0,2026-11-17,Y,N,N
+M10008,2026-11-13,community,referral,cafe_post,SQLD,2027-03,미응답,6,0,0,0,0,2026-11-29,Y,Y,N
+M10012,2025-07-04,youtube,shorts,term_shorts,컴활 2급,2026-09,전직준비,55,0,0,0,0,2026-06-09,Y,N,N
+M10013,2026-10-04,direct,none,(none),SQLD,2027-01,전직준비,4,1,1,0,0,2026-11-29,N,N,N
+M10018,2026-04-28,youtube,video,sqld_lecture,SQLD,2026-10,대학생,57,1,0,0,0,2026-08-18,Y,Y,N
+M10021,2025-10-14,instagram,paid_social,cardnews_dec,SQLD,2025-11,직장인,4,1,0,0,0,2025-10-24,Y,N,N
+M10024,2026-09-10,youtube,shorts,term_shorts,SQLD,2027-03,대학생,5,1,1,0,0,2026-11-27,N,N,N
+M10027,2025-03-18,newsletter,email,exam_alert,컴활 2급,미정,대학생,3,2,0,0,0,2025-09-15,Y,N,N
+M10029,2026-11-13,naver,blog,sqld_blog,SQLD,2027-04,전직준비,3,9,0,3,63000,2026-11-29,Y,N,N
+M10033,2025-04-14,direct,none,(none),정보처리산업기사,2025-12,전직준비,2,1,0,0,0,2025-08-26,N,Y,N
+M10034,2025-09-30,direct,none,(none),정보처리산업기사,2026-08,미응답,4,0,0,1,13000,2026-08-23,Y,Y,N
+M10037,2025-05-17,youtube,shorts,term_shorts,SQLD,미정,대학생,58,0,0,1,15000,2026-09-06,Y,N,N
+M10041,2026-09-15,youtube,shorts,term_shorts,미정,미정,대학생,51,0,0,0,0,2026-12-03,Y,Y,N
+M10043,2026-11-22,naver,blog,sqld_blog,컴활 2급,2027-02,대학생,17,0,1,0,0,2026-11-30,Y,N,N
+M10046,2026-10-25,youtube,shorts,term_shorts,컴활 2급,2027-04,전직준비,24,0,1,0,0,2026-11-27,Y,Y,N
+M10049,2026-02-11,youtube,shorts,term_shorts,미정,미정,대학생,12,0,0,0,0,2026-05-12,N,Y,N
+M10052,2026-10-25,naver,cpc,sqld_search,SQLD,2027-04,미응답,6,2,0,0,0,2026-11-28,N,Y,N
+M10057,2025-06-13,instagram,paid_social,cardnews_dec,SQLD,미정,전직준비,6,0,1,0,0,2026-11-30,N,N,N
+M10058,2026-09-18,youtube,shorts,term_shorts,컴활 2급,2026-10,직장인,12,9,0,2,26000,2026-09-24,Y,N,N
+M10063,2026-09-12,youtube,shorts,term_shorts,정보처리기사,2027-01,직장인,26,1,0,0,0,2026-11-28,N,N,N
+M10066,2026-11-24,youtube,shorts,term_shorts,정보처리기사,2027-03,대학생,14,0,0,0,0,2026-11-26,Y,N,N
+M10067,2026-09-06,naver,blog,sqld_blog,SQLD,2027-03,직장인,5,2,0,1,25000,2026-09-09,N,Y,N
+M10070,2025-10-10,direct,none,(none),컴활 2급,2026-01,대학생,7,0,0,0,0,2026-01-31,N,N,N
+M10073,2026-10-20,youtube,shorts,term_shorts,SQLD,2027-06,대학생,44,0,1,0,0,2026-12-01,Y,Y,N
+M10077,2026-10-13,instagram,paid_social,cardnews_dec,SQLD,2027-02,직장인,3,0,0,0,0,2026-11-30,Y,Y,N
+M10080,2025-09-15,direct,none,(none),SQLD,2027-03,대학생,16,0,0,0,0,2026-12-02,Y,Y,N
+M10084,2026-01-19,youtube,shorts,term_shorts,SQLD,미정,직장인,19,0,0,0,0,2026-02-13,Y,N,N
+M10085,2025-11-05,youtube,shorts,term_shorts,정보처리기사,2026-07,전직준비,54,0,0,0,0,2026-04-11,Y,Y,N
+M10088,2026-10-24,instagram,paid_social,cardnews_dec,SQLD,2027-04,대학생,3,0,0,2,40000,2026-11-14,Y,N,N
+M10091,2026-09-16,youtube,shorts,term_shorts,컴활 1급,미정,직장인,37,0,0,0,0,2026-11-26,Y,N,N
+M10095,2025-08-03,direct,none,(none),컴활 2급,2026-05,직장인,6,3,0,2,26000,2026-05-20,Y,N,N
+M10098,2026-09-13,instagram,paid_social,cardnews_dec,컴활 2급,2026-12,직장인,14,0,0,0,0,2026-11-25,Y,N,N
+M10102,2025-10-05,direct,none,(none),정보처리산업기사,2026-03,직장인,2,2,0,0,0,2026-02-21,N,Y,N
+M10103,2026-10-14,naver,cpc,sqld_search,컴활 2급,2026-12,전직준비,1,2,0,0,0,2026-11-01,Y,Y,Y
+M10107,2026-10-04,community,referral,cafe_post,정보처리기사,2026-12,대학생,5,0,0,0,0,2026-11-04,Y,N,N
+M10109,2025-08-24,direct,none,(none),컴활 2급,2026-02,직장인,7,0,0,0,0,2026-01-04,Y,Y,N
+M10113,2026-02-14,direct,none,(none),컴활 1급,미정,대학생,5,4,0,0,0,2026-03-18,Y,Y,N
+M10116,2026-02-05,community,referral,cafe_post,정보처리산업기사,2026-08,미응답,11,0,0,0,0,2026-07-11,Y,N,N
+M10118,2026-11-21,instagram,paid_social,cardnews_dec,SQLD,미정,미응답,9,3,0,2,50000,2026-11-28,Y,N,N
+M10122,2026-09-10,youtube,shorts,term_shorts,SQLD,2027-01,대학생,19,6,1,0,0,2026-12-02,Y,Y,N
+M10124,2026-09-05,youtube,shorts,term_shorts,컴활 2급,2027-01,대학생,27,0,1,0,0,2026-12-02,N,Y,N
+M10129,2026-07-01,naver,blog,sqld_blog,미정,미정,대학생,57,0,0,0,0,2026-07-25,N,Y,Y
+M10131,2026-11-10,youtube,video,sqld_lecture,컴활 1급,2027-04,직장인,53,0,1,0,0,2026-12-03,N,N,N
+M10134,2025-12-31,instagram,paid_social,cardnews_dec,미정,미정,대학생,21,0,0,0,0,2026-09-19,Y,N,N
+M10136,2025-03-23,naver,blog,sqld_blog,정보처리기사,2025-12,대학생,5,0,0,3,53000,2025-11-18,Y,Y,N
+M10140,2026-04-18,naver,blog,sqld_blog,SQLD,2026-09,직장인,11,5,0,1,13000,2026-05-22,Y,N,N
+M10142,2026-11-04,naver,cpc,sqld_search,SQLD,2027-03,미응답,1,3,0,0,0,2026-11-09,N,N,N
+M10145,2025-08-03,naver,cpc,sqld_search,정보처리기사,2027-03,전직준비,9,0,0,0,0,2026-11-25,Y,Y,N
+M10148,2025-04-24,youtube,video,sqld_lecture,SQLD,미정,직장인,19,2,0,1,15000,2025-09-07,Y,N,N
+M10153,2025-04-26,instagram,paid_social,cardnews_dec,SQLD,2027-01,대학생,4,2,0,1,13000,2026-11-02,N,Y,N
+M10154,2026-10-26,direct,none,(none),컴활 1급,2027-01,직장인,1,0,1,0,0,2026-11-28,Y,N,N
+M10159,2025-03-06,instagram,paid_social,cardnews_dec,컴활 1급,2025-07,전직준비,20,8,0,1,15000,2025-06-12,Y,N,N
+M10160,2026-09-02,youtube,shorts,term_shorts,SQLD,2027-02,미응답,119,1,0,0,0,2026-10-30,N,Y,N
+M10163,2026-10-24,naver,blog,sqld_blog,SQLD,2026-12,대학생,3,0,0,1,25000,2026-11-08,N,Y,N
+M10166,2025-03-16,youtube,video,sqld_lecture,컴활 2급,2027-03,대학생,39,2,0,0,0,2026-12-03,N,Y,N
+M10170,2026-11-09,youtube,video,sqld_lecture,SQLD,2026-12,대학생,22,2,0,1,15000,2026-12-01,Y,N,N
+M10174,2025-06-24,naver,cpc,sqld_search,컴활 2급,미정,대학생,4,1,0,0,0,2026-11-26,N,Y,N
+M10176,2026-11-24,naver,blog,sqld_blog,컴활 1급,2027-01,미응답,16,1,0,0,0,2026-11-27,N,Y,N
+M10178,2026-10-11,direct,none,(none),SQLD,2027-01,직장인,24,0,0,2,30000,2026-11-29,N,N,N
+M10182,2025-10-25,newsletter,email,exam_alert,미정,미정,직장인,3,0,0,0,0,2026-01-12,Y,N,N
+M10186,2025-11-13,youtube,shorts,term_shorts,SQLD,2026-03,직장인,24,0,0,0,0,2025-12-11,Y,Y,N
+M10189,2025-07-26,naver,blog,sqld_blog,컴활 1급,2027-04,대학생,4,3,0,1,15000,2026-11-28,Y,N,N
+M10192,2026-11-24,direct,none,(none),SQLD,2027-03,직장인,13,10,0,2,26000,2026-12-02,N,Y,Y
+M10194,2026-09-11,youtube,shorts,term_shorts,컴활 1급,2027-03,직장인,37,9,0,3,45000,2026-11-24,N,N,N
+M10196,2026-09-08,youtube,shorts,term_shorts,컴활 1급,2027-06,미응답,20,0,2,0,0,2026-12-02,N,N,N
+M10200,2026-09-07,instagram,paid_social,cardnews_dec,SQLD,미정,대학생,9,3,0,0,0,2026-09-11,N,Y,N
+M10203,2026-04-06,instagram,paid_social,cardnews_dec,SQLD,2026-12,대학생,1,0,0,0,0,2026-10-04,Y,N,N
+M10205,2026-10-16,youtube,video,sqld_lecture,미정,미정,전직준비,9,2,1,0,0,2026-11-28,Y,Y,N
+M10210,2026-11-10,naver,cpc,sqld_search,컴활 2급,2027-06,대학생,6,2,0,0,0,2026-12-01,Y,Y,N
+M10211,2025-06-06,youtube,shorts,term_shorts,SQLD,2026-05,대학생,47,0,0,0,0,2026-05-23,Y,N,N
+M10215,2026-06-10,naver,cpc,sqld_search,컴활 1급,2027-03,대학생,2,5,0,2,30000,2026-11-28,N,Y,N
+M10217,2026-07-09,newsletter,email,exam_alert,컴활 1급,2027-02,전직준비,6,3,0,1,15000,2026-10-31,Y,Y,N
+M10222,2026-01-17,naver,cpc,sqld_search,SQLD,2026-07,직장인,6,2,0,1,13000,2026-03-30,Y,Y,N
+M10223,2026-11-11,youtube,shorts,term_shorts,컴활 1급,2027-01,직장인,31,0,0,0,0,2026-11-11,Y,Y,N
+M10227,2026-10-18,community,referral,cafe_post,컴활 2급,2027-01,대학생,2,2,0,0,0,2026-11-05,N,Y,N
+M10230,2026-04-29,community,referral,cafe_post,SQLD,2027-06,대학생,1,2,0,0,0,2026-11-30,Y,Y,N
+M10233,2026-10-28,instagram,paid_social,cardnews_dec,SQLD,2026-12,대학생,6,0,1,0,0,2026-12-03,Y,Y,N
+M10235,2025-07-03,naver,blog,sqld_blog,SQLD,2026-04,대학생,11,1,0,0,0,2026-02-11,Y,N,N
+M10239,2026-11-19,direct,none,(none),SQLD,2027-02,대학생,18,1,2,0,0,2026-12-03,Y,N,N
+M10242,2026-10-04,naver,blog,sqld_blog,SQLD,2027-01,대학생,3,0,0,0,0,2026-11-26,Y,N,N
+M10244,2026-10-05,youtube,shorts,term_shorts,컴활 2급,2027-01,직장인,23,0,2,0,0,2026-11-27,Y,Y,Y
+M10247,2025-09-09,youtube,shorts,term_shorts,SQLD,2026-05,대학생,24,0,0,0,0,2026-02-07,Y,N,N
+M10250,2026-09-22,naver,blog,sqld_blog,SQLD,2026-12,대학생,2,0,0,1,15000,2026-10-23,N,N,N
+M10255,2025-09-17,instagram,paid_social,cardnews_dec,SQLD,2027-01,대학생,1,0,2,0,0,2026-11-27,Y,N,N
+M10258,2026-10-20,naver,blog,sqld_blog,컴활 2급,2027-01,직장인,0,1,0,2,26000,2026-11-18,Y,Y,N
+M10260,2025-08-21,youtube,shorts,term_shorts,SQLD,2027-01,대학생,65,0,1,0,0,2026-12-02,Y,Y,N
+M10263,2026-09-21,youtube,shorts,term_shorts,정보처리기사,2027-03,미응답,10,1,1,0,0,2026-11-30,Y,N,N
+M10267,2026-06-07,naver,blog,sqld_blog,정보처리기사,미정,직장인,2,1,0,0,0,2026-12-02,Y,Y,N
+M10269,2026-09-13,youtube,shorts,term_shorts,정보처리기사,2027-03,전직준비,57,0,0,0,0,2026-11-03,Y,N,N
+M10272,2025-12-25,naver,cpc,sqld_search,컴활 1급,2026-11,직장인,4,3,0,1,15000,2026-09-09,N,N,N
+M10274,2026-09-21,naver,blog,sqld_blog,정보처리기사,2027-04,대학생,8,3,0,0,0,2026-11-28,Y,N,N
+M10277,2026-01-21,naver,cpc,sqld_search,정보처리기사,2026-08,직장인,5,0,0,0,0,2026-04-27,Y,N,N
+M10280,2025-10-15,youtube,video,sqld_lecture,SQLD,2026-12,대학생,5,0,1,0,0,2026-11-28,Y,N,N
+M10285,2026-11-23,instagram,paid_social,cardnews_dec,SQLD,2027-03,직장인,3,16,0,2,40000,2026-11-26,Y,Y,N
+M10287,2026-05-21,naver,blog,sqld_blog,컴활 1급,2027-01,직장인,17,0,0,0,0,2026-10-08,N,N,N
+M10290,2026-04-17,naver,cpc,sqld_search,SQLD,2026-11,미응답,4,0,0,0,0,2026-07-20,N,N,N
+M10293,2026-11-09,naver,blog,sqld_blog,SQLD,미정,직장인,5,0,0,0,0,2026-11-16,N,N,N
+M10295,2026-09-25,newsletter,email,exam_alert,SQLD,2026-11,대학생,14,0,0,1,25000,2026-10-07,N,Y,N
+M10299,2025-03-06,youtube,video,sqld_lecture,컴활 2급,미정,직장인,67,5,0,1,14000,2026-08-15,Y,Y,Y
+M10302,2026-08-18,naver,cpc,sqld_search,SQLD,미정,대학생,3,0,0,0,0,2026-11-09,Y,Y,N
+M10306,2026-02-21,youtube,shorts,term_shorts,컴활 2급,2026-05,대학생,47,0,0,0,0,2026-05-29,Y,N,N
+M10308,2026-12-01,youtube,shorts,term_shorts,SQLD,2027-01,대학생,146,0,1,0,0,2026-12-02,N,Y,N
+M10311,2025-10-10,newsletter,email,exam_alert,SQLD,2026-11,대학생,1,0,0,0,0,2026-09-01,N,N,N
+M10313,2026-11-01,naver,blog,sqld_blog,컴활 1급,2027-01,직장인,6,6,0,1,15000,2026-11-26,Y,Y,N
+M10317,2026-05-08,instagram,paid_social,cardnews_dec,SQLD,2027-03,전직준비,4,3,2,0,0,2026-11-30,N,N,N
+M10319,2026-10-29,youtube,shorts,term_shorts,SQLD,2026-12,전직준비,63,2,0,0,0,2026-11-30,Y,Y,Y
+M10322,2026-10-01,naver,blog,sqld_blog,SQLD,2027-02,미응답,5,5,0,1,25000,2026-12-03,Y,N,N
+M10327,2026-10-04,youtube,shorts,term_shorts,컴활 1급,2027-01,직장인,24,0,0,0,0,2026-11-12,Y,N,N
+M10329,2026-11-24,community,referral,cafe_post,SQLD,2027-03,직장인,22,1,0,1,25000,2026-12-03,Y,N,N
+M10333,2025-11-11,youtube,shorts,term_shorts,정보처리산업기사,2026-06,직장인,18,1,0,0,0,2026-03-14,Y,N,N
+M10335,2026-10-27,newsletter,email,exam_alert,정보처리기사,미정,대학생,12,9,0,1,15000,2026-11-03,Y,N,N
+M10338,2026-03-16,youtube,shorts,term_shorts,정보처리기사,2026-05,직장인,28,0,0,0,0,2026-04-13,Y,N,N
+M10342,2026-05-29,youtube,video,sqld_lecture,미정,미정,직장인,20,0,2,0,0,2026-12-02,Y,Y,N
+M10344,2026-06-04,youtube,video,sqld_lecture,정보처리산업기사,2026-09,직장인,9,1,0,0,0,2026-08-05,Y,Y,N
+M10348,2026-09-08,youtube,shorts,term_shorts,SQLD,2027-01,대학생,94,0,0,0,0,2026-11-22,N,N,N
+M10351,2026-02-22,naver,blog,sqld_blog,SQLD,2027-03,대학생,15,1,0,3,63000,2026-12-03,Y,Y,N
+M10354,2026-10-16,naver,blog,sqld_blog,미정,미정,전직준비,5,0,0,0,0,2026-12-01,Y,N,N
+M10355,2026-07-08,naver,cpc,sqld_search,컴활 1급,2027-01,직장인,3,0,0,0,0,2026-10-16,Y,N,N
+M10358,2026-09-10,youtube,shorts,term_shorts,SQLD,2027-01,직장인,73,0,0,0,0,2026-09-28,N,N,N
+M10361,2026-02-13,instagram,paid_social,cardnews_dec,정보처리산업기사,2027-06,대학생,7,0,1,0,0,2026-11-29,Y,N,N
+M10364,2025-03-22,naver,cpc,sqld_search,SQLD,2026-08,대학생,0,2,0,0,0,2026-05-09,Y,Y,N
+M10368,2025-12-01,newsletter,email,exam_alert,컴활 2급,2027-02,직장인,9,0,0,0,0,2026-10-20,Y,N,N
+M10371,2026-11-14,youtube,video,sqld_lecture,컴활 1급,2027-04,직장인,35,3,0,1,15000,2026-12-03,N,Y,N
+M10375,2026-10-17,youtube,video,sqld_lecture,SQLD,2027-01,대학생,15,0,0,1,25000,2026-11-30,Y,N,N
+M10378,2026-11-13,youtube,video,sqld_lecture,정보처리산업기사,2027-03,대학생,20,3,1,0,0,2026-12-02,Y,Y,N
+M10380,2026-11-09,youtube,shorts,term_shorts,컴활 2급,2027-03,미응답,20,0,0,0,0,2026-11-22,Y,N,N
+M10384,2026-05-13,instagram,paid_social,cardnews_dec,정보처리기사,2027-02,대학생,2,3,0,1,25000,2026-10-17,Y,Y,Y
+M10387,2026-12-01,youtube,shorts,term_shorts,컴활 1급,2026-12,대학생,13,1,1,0,0,2026-12-01,Y,Y,N
+M10390,2025-09-21,youtube,shorts,term_shorts,정보처리기사,2026-09,미응답,30,0,0,0,0,2026-08-12,N,N,N
+M10392,2026-09-29,youtube,video,sqld_lecture,정보처리기사,2027-02,직장인,63,0,0,0,0,2026-10-02,Y,N,N
+M10396,2026-03-12,naver,blog,sqld_blog,정보처리기사,2026-07,미응답,1,5,0,0,0,2026-07-20,Y,N,N
+M10398,2025-07-19,naver,cpc,sqld_search,SQLD,2026-02,직장인,1,2,0,0,0,2026-01-26,Y,Y,N
+M10402,2025-06-18,youtube,video,sqld_lecture,컴활 2급,2026-06,직장인,5,2,0,0,0,2026-06-09,Y,N,N
+M10403,2026-10-10,youtube,video,sqld_lecture,SQLD,미정,직장인,38,0,2,0,0,2026-12-01,Y,Y,N
+M10407,2026-09-14,instagram,paid_social,cardnews_dec,SQLD,2027-06,대학생,0,3,1,0,0,2026-12-03,N,N,N
+M10411,2025-12-24,youtube,shorts,term_shorts,정보처리산업기사,2026-09,직장인,58,0,0,0,0,2026-05-03,Y,N,N
+M10412,2026-11-25,community,referral,cafe_post,SQLD,2027-01,미응답,1,3,1,0,0,2026-12-03,N,Y,N
+M10417,2026-11-22,naver,blog,sqld_blog,SQLD,2027-02,직장인,0,0,0,1,13000,2026-12-03,Y,N,N
+M10419,2026-02-22,newsletter,email,exam_alert,SQLD,2027-01,대학생,1,1,0,0,0,2026-11-26,Y,N,N
+M10423,2026-10-13,youtube,video,sqld_lecture,SQLD,2027-01,전직준비,13,9,0,1,13000,2026-11-18,Y,Y,N
+M10426,2025-06-08,naver,blog,sqld_blog,SQLD,미정,대학생,3,0,0,0,0,2025-07-11,Y,N,N
+M10427,2025-08-11,youtube,video,sqld_lecture,컴활 2급,2026-06,전직준비,16,1,0,1,14000,2026-06-11,Y,N,N
+M10432,2026-09-27,naver,blog,sqld_blog,컴활 2급,2026-12,직장인,0,0,0,1,12000,2026-10-09,N,N,N
+M10433,2026-08-11,youtube,shorts,term_shorts,컴활 1급,2027-01,직장인,101,0,2,0,0,2026-11-28,Y,Y,N
+M10437,2026-06-29,community,referral,cafe_post,정보처리기사,2026-12,직장인,8,1,0,0,0,2026-09-28,Y,Y,N
+M10440,2025-03-10,youtube,video,sqld_lecture,SQLD,2026-10,대학생,9,1,0,1,13000,2026-10-09,Y,N,N
+M10444,2026-01-22,youtube,video,sqld_lecture,정보처리기사,2026-11,직장인,19,3,0,0,0,2026-10-30,N,N,N
+M10445,2026-05-06,naver,cpc,sqld_search,컴활 1급,2026-09,대학생,21,1,0,0,0,2026-05-20,N,N,N
+M10448,2026-02-01,instagram,paid_social,cardnews_dec,SQLD,2027-02,미응답,4,0,2,0,0,2026-11-28,Y,N,N
+M10452,2025-08-07,youtube,video,sqld_lecture,SQLD,2027-04,대학생,18,2,0,1,13000,2026-12-01,N,Y,N
+M10455,2025-07-16,youtube,video,sqld_lecture,미정,미정,직장인,7,3,0,0,0,2025-09-26,Y,Y,N
+M10459,2026-01-31,youtube,shorts,term_shorts,컴활 2급,미정,대학생,80,0,0,0,0,2026-11-03,Y,N,N
+M10461,2025-08-23,naver,blog,sqld_blog,컴활 2급,2027-01,대학생,7,0,0,1,12000,2026-11-29,N,Y,Y
+M10464,2025-07-07,youtube,video,sqld_lecture,컴활 2급,2027-01,미응답,13,1,0,1,12000,2026-11-16,N,N,N
+M10468,2026-01-23,direct,none,(none),SQLD,2027-01,대학생,16,1,0,3,63000,2026-11-12,N,N,N
+M10470,2026-11-14,newsletter,email,exam_alert,컴활 1급,2027-01,전직준비,1,2,0,0,0,2026-11-23,N,Y,Y
+M10473,2025-11-19,youtube,shorts,term_shorts,정보처리산업기사,2026-08,직장인,15,0,0,0,0,2026-05-17,Y,Y,N
+M10477,2025-08-09,naver,blog,sqld_blog,SQLD,2027-01,전직준비,6,4,0,1,13000,2026-10-10,N,N,N
+M10480,2026-11-12,community,referral,cafe_post,SQLD,2027-02,직장인,3,1,0,1,25000,2026-11-30,Y,N,N
+M10481,2025-05-29,youtube,video,sqld_lecture,컴활 1급,2025-12,직장인,10,1,0,1,15000,2025-10-22,Y,N,N
+M10486,2026-11-11,direct,none,(none),SQLD,2027-01,전직준비,7,0,1,0,0,2026-12-01,Y,N,N
+M10489,2026-06-11,youtube,shorts,term_shorts,컴활 1급,2026-08,직장인,52,0,0,0,0,2026-08-12,N,Y,N
+M10491,2025-09-11,youtube,shorts,term_shorts,컴활 2급,미정,직장인,49,0,0,0,0,2026-11-03,Y,Y,N
+M10494,2025-04-03,naver,blog,sqld_blog,SQLD,2026-05,대학생,0,0,0,0,0,2026-05-02,N,Y,N
+M10496,2026-10-11,youtube,shorts,term_shorts,컴활 1급,2026-12,대학생,11,0,2,1,15000,2026-11-27,Y,Y,N
+M10500,2026-10-23,naver,blog,sqld_blog,SQLD,2027-03,대학생,1,1,0,2,40000,2026-12-03,Y,N,N
+M10503,2026-11-19,naver,blog,sqld_blog,SQLD,2027-02,직장인,12,0,0,0,0,2026-11-26,Y,N,N
+M10505,2026-10-18,newsletter,email,exam_alert,컴활 1급,2026-12,직장인,1,0,0,0,0,2026-11-29,Y,N,N
+M10510,2026-04-04,community,referral,cafe_post,SQLD,2027-03,직장인,6,0,0,0,0,2026-11-25,N,N,N
+M10513,2026-03-05,naver,blog,sqld_blog,정보처리산업기사,2027-01,대학생,6,0,0,0,0,2026-11-14,Y,Y,N
+M10514,2026-05-04,direct,none,(none),SQLD,미정,전직준비,2,4,0,1,13000,2026-07-16,Y,N,N
+M10517,2025-06-19,newsletter,email,exam_alert,SQLD,2026-05,직장인,6,5,0,1,13000,2025-11-25,N,Y,N
+M10520,2026-04-21,naver,cpc,sqld_search,컴활 2급,2026-11,미응답,12,2,0,1,14000,2026-07-09,Y,Y,N
+M10523,2026-11-04,naver,blog,sqld_blog,SQLD,2027-04,대학생,7,0,0,1,25000,2026-11-25,Y,N,N
+M10527,2026-11-18,community,referral,cafe_post,컴활 1급,2027-04,대학생,9,0,1,0,0,2026-12-03,Y,Y,N
+M10530,2026-06-03,youtube,video,sqld_lecture,컴활 1급,2026-08,직장인,24,3,0,1,15000,2026-07-20,Y,Y,N
+M10533,2026-11-17,youtube,shorts,term_shorts,SQLD,2027-03,대학생,48,0,0,0,0,2026-11-30,Y,N,N
+M10536,2025-06-19,youtube,video,sqld_lecture,SQLD,2026-11,전직준비,17,8,0,1,13000,2026-05-25,N,N,N
+M10539,2026-08-13,naver,blog,sqld_blog,미정,미정,전직준비,6,2,1,0,0,2026-12-03,Y,N,N
+M10541,2026-01-13,direct,none,(none),컴활 1급,2027-02,전직준비,10,0,0,0,0,2026-11-26,Y,Y,N
+M10546,2026-07-19,youtube,video,sqld_lecture,SQLD,2027-01,대학생,27,8,0,3,43000,2026-10-17,Y,N,N
+M10547,2026-07-06,naver,cpc,sqld_search,컴활 1급,미정,전직준비,6,7,0,0,0,2026-08-01,Y,Y,N
+M10550,2026-09-12,instagram,paid_social,cardnews_dec,컴활 2급,미정,미응답,1,6,0,2,26000,2026-12-02,Y,Y,N
+M10553,2026-10-02,naver,cpc,sqld_search,SQLD,2027-02,직장인,3,4,0,1,25000,2026-11-01,Y,N,N
+M10556,2025-07-10,instagram,paid_social,cardnews_dec,SQLD,2025-12,직장인,3,0,0,1,13000,2025-10-06,N,N,N
+M10561,2026-01-01,naver,blog,sqld_blog,컴활 2급,2026-12,직장인,18,0,0,0,0,2026-08-10,Y,N,N
+M10564,2026-08-28,direct,none,(none),미정,미정,직장인,18,2,0,0,0,2026-09-24,Y,Y,N
+M10566,2026-11-25,naver,blog,sqld_blog,정보처리산업기사,2027-02,직장인,3,16,0,1,25000,2026-12-03,Y,N,N
+M10568,2025-06-12,youtube,shorts,term_shorts,컴활 2급,2025-10,직장인,19,0,0,0,0,2025-07-18,N,N,N
+M10572,2026-11-06,youtube,shorts,term_shorts,SQLD,2027-06,대학생,53,1,0,0,0,2026-11-26,N,Y,N
+M10576,2026-07-03,youtube,video,sqld_lecture,SQLD,2026-12,전직준비,9,0,0,0,0,2026-10-25,N,Y,N
+M10579,2026-09-08,instagram,paid_social,cardnews_dec,SQLD,2026-12,미응답,4,1,0,1,13000,2026-11-17,N,Y,Y
+M10580,2026-07-13,naver,cpc,sqld_search,정보처리산업기사,2026-12,직장인,7,0,0,0,0,2026-08-21,Y,N,N
+M10583,2026-03-22,community,referral,cafe_post,미정,미정,대학생,7,0,0,1,15000,2026-10-05,N,N,N
+M10588,2026-10-13,direct,none,(none),SQLD,2026-12,대학생,14,0,0,0,0,2026-11-15,N,Y,Y
+M10589,2025-08-15,naver,cpc,sqld_search,컴활 2급,미정,대학생,2,8,0,1,14000,2026-12-03,Y,N,N
+M10594,2025-09-10,naver,blog,sqld_blog,SQLD,2026-12,직장인,9,0,2,0,0,2026-12-03,Y,Y,N
+M10595,2026-06-03,naver,blog,sqld_blog,SQLD,2026-12,대학생,6,0,0,0,0,2026-06-13,N,N,N
+M10599,2026-09-18,community,referral,cafe_post,미정,미정,미응답,0,4,2,0,0,2026-11-27,N,N,N
+M10603,2026-05-07,naver,cpc,sqld_search,SQLD,2026-12,전직준비,3,40,0,2,38000,2026-10-07,Y,Y,N
+M10604,2025-05-22,naver,blog,sqld_blog,SQLD,2025-12,직장인,33,1,0,0,0,2025-12-10,Y,N,N
+M10609,2026-07-21,newsletter,email,exam_alert,SQLD,2026-08,직장인,6,2,0,1,13000,2026-07-25,Y,N,N
+M10611,2025-03-29,naver,blog,sqld_blog,SQLD,2026-04,미응답,6,0,0,0,0,2026-01-27,N,Y,N
+M10613,2026-01-14,youtube,shorts,term_shorts,미정,미정,대학생,101,3,1,0,0,2026-11-27,Y,N,N
+M10618,2025-05-13,naver,cpc,sqld_search,정보처리기사,미정,직장인,13,7,0,1,15000,2026-01-08,Y,N,N
+M10620,2026-11-12,instagram,paid_social,cardnews_dec,SQLD,2027-01,직장인,2,0,0,0,0,2026-11-16,Y,Y,N
+M10623,2026-01-23,youtube,video,sqld_lecture,정보처리산업기사,2027-03,대학생,3,3,0,0,0,2026-11-01,N,N,N
+M10626,2025-04-20,naver,blog,sqld_blog,정보처리기사,2026-10,전직준비,8,3,0,2,38000,2026-09-19,Y,Y,Y
+M10628,2025-05-15,youtube,shorts,term_shorts,SQLD,2027-01,전직준비,13,2,1,0,0,2026-12-02,N,Y,N
+M10633,2025-04-16,newsletter,email,exam_alert,미정,미정,직장인,20,0,0,0,0,2026-08-05,Y,N,N
+M10636,2025-08-13,newsletter,email,exam_alert,SQLD,2027-02,직장인,1,2,1,0,0,2026-12-01,N,N,N
+M10638,2026-08-23,youtube,video,sqld_lecture,SQLD,2026-10,대학생,7,1,0,1,25000,2026-09-05,Y,N,N
+M10642,2026-10-02,youtube,shorts,term_shorts,SQLD,2026-12,직장인,61,0,1,0,0,2026-12-02,N,N,N
+M10644,2026-09-29,youtube,shorts,term_shorts,SQLD,2027-01,전직준비,58,0,0,1,25000,2026-12-03,Y,N,N
+M10646,2025-06-05,youtube,shorts,term_shorts,미정,미정,직장인,18,5,0,1,25000,2026-01-13,Y,N,N
+M10649,2025-03-22,instagram,paid_social,cardnews_dec,정보처리기사,2027-03,직장인,4,0,0,0,0,2026-11-27,Y,Y,Y
+M10652,2025-11-30,instagram,paid_social,cardnews_dec,정보처리산업기사,2026-06,대학생,10,1,0,0,0,2026-04-29,Y,N,N
+M10655,2025-11-17,youtube,shorts,term_shorts,SQLD,2026-12,대학생,22,0,0,1,13000,2026-11-10,Y,Y,N
+M10658,2025-11-19,youtube,shorts,term_shorts,SQLD,2026-10,전직준비,29,0,0,0,0,2026-08-01,Y,N,N
+M10662,2026-06-18,naver,cpc,sqld_search,컴활 2급,2026-11,미응답,7,0,0,0,0,2026-09-04,N,N,N
+M10665,2026-09-13,naver,cpc,sqld_search,컴활 2급,2027-04,직장인,0,3,2,0,0,2026-12-02,N,Y,N
+M10668,2025-10-22,youtube,video,sqld_lecture,SQLD,미정,직장인,14,6,0,3,63000,2026-06-15,Y,Y,N
+M10671,2026-10-13,community,referral,cafe_post,컴활 1급,2026-12,대학생,3,0,1,0,0,2026-12-01,Y,N,N
+M10674,2025-06-22,naver,blog,sqld_blog,정보처리기사,2027-02,직장인,3,0,0,0,0,2026-11-06,Y,N,N
+M10678,2025-12-24,naver,blog,sqld_blog,미정,미정,전직준비,4,0,1,0,0,2026-11-27,N,N,N
+M10681,2026-01-19,youtube,video,sqld_lecture,SQLD,2026-03,직장인,12,0,0,0,0,2026-02-23,Y,Y,N
+M10683,2026-03-12,community,referral,cafe_post,컴활 1급,2026-05,전직준비,4,1,0,0,0,2026-03-25,Y,N,N
+M10687,2025-06-27,community,referral,cafe_post,SQLD,2026-12,직장인,6,1,0,0,0,2026-10-03,Y,Y,N
+M10689,2026-09-12,youtube,shorts,term_shorts,SQLD,2027-01,대학생,11,4,0,1,15000,2026-12-03,N,Y,N
+M10691,2026-07-24,naver,cpc,sqld_search,정보처리산업기사,2027-04,미응답,13,0,0,0,0,2026-10-15,Y,Y,N
+M10696,2026-01-01,youtube,shorts,term_shorts,정보처리기사,2027-06,대학생,32,0,0,0,0,2026-11-26,Y,N,N
+M10697,2026-11-15,youtube,video,sqld_lecture,컴활 2급,미정,직장인,21,5,0,1,12000,2026-11-15,Y,Y,Y
+M10702,2026-10-22,naver,blog,sqld_blog,컴활 2급,2027-02,미응답,4,0,0,1,14000,2026-11-24,Y,Y,N
+M10703,2026-04-19,direct,none,(none),정보처리산업기사,2026-10,직장인,20,0,0,0,0,2026-07-02,Y,Y,N
+M10706,2025-11-09,youtube,shorts,term_shorts,컴활 2급,2026-06,직장인,34,10,0,1,14000,2026-06-11,Y,Y,N
+M10711,2025-10-20,youtube,shorts,term_shorts,SQLD,2026-11,대학생,25,0,0,0,0,2026-08-07,Y,N,N
+M10712,2026-11-02,naver,blog,sqld_blog,SQLD,2027-04,미응답,5,1,0,2,40000,2026-11-09,Y,N,N
+M10716,2026-03-31,youtube,shorts,term_shorts,컴활 2급,2026-08,미응답,41,0,0,0,0,2026-07-08,Y,Y,N
+M10720,2025-03-05,youtube,video,sqld_lecture,정보처리기사,2027-03,직장인,31,3,1,0,0,2026-12-03,N,Y,N
+M10723,2025-07-30,youtube,shorts,term_shorts,정보처리기사,2026-03,대학생,36,3,0,0,0,2026-03-15,N,Y,Y
+M10726,2026-10-08,naver,blog,sqld_blog,SQLD,2027-03,미응답,14,3,0,0,0,2026-11-14,N,N,N
+M10727,2026-05-30,instagram,paid_social,cardnews_dec,SQLD,2026-12,직장인,1,0,0,0,0,2026-09-01,Y,Y,Y
+M10731,2026-07-09,youtube,shorts,term_shorts,컴활 2급,2027-04,직장인,32,0,1,0,0,2026-11-28,N,N,N
+M10735,2026-08-01,direct,none,(none),미정,미정,대학생,19,0,0,0,0,2026-11-18,Y,N,N
+M10737,2025-10-15,direct,none,(none),정보처리기사,2026-12,직장인,8,0,0,0,0,2026-11-30,Y,Y,N
+M10740,2025-10-20,naver,blog,sqld_blog,SQLD,2027-02,대학생,2,2,0,1,15000,2026-11-30,Y,Y,N
+M10744,2026-06-21,youtube,shorts,term_shorts,컴활 2급,2026-12,직장인,7,0,0,1,12000,2026-12-01,Y,N,N
+M10745,2026-05-28,youtube,shorts,term_shorts,SQLD,2026-08,대학생,22,1,0,0,0,2026-08-20,N,Y,N
+M10750,2026-09-26,youtube,video,sqld_lecture,SQLD,미정,대학생,25,0,0,0,0,2026-11-28,Y,N,N
+M10751,2026-04-02,instagram,paid_social,cardnews_dec,SQLD,2026-09,대학생,21,0,0,1,13000,2026-08-13,N,Y,N
+M10756,2026-10-11,youtube,shorts,term_shorts,SQLD,2026-12,직장인,66,1,0,0,0,2026-10-17,Y,N,N
+M10759,2026-08-03,naver,blog,sqld_blog,SQLD,미정,직장인,9,9,0,0,0,2026-10-28,N,N,N
+M10762,2026-08-19,naver,cpc,sqld_search,미정,미정,미응답,7,0,0,1,13000,2026-10-01,N,Y,N
+M10764,2026-05-14,instagram,paid_social,cardnews_dec,SQLD,2027-02,미응답,0,1,0,2,38000,2026-10-22,N,Y,Y
+M10768,2026-12-01,direct,none,(none),컴활 2급,2027-01,미응답,3,0,0,0,0,2026-12-02,Y,N,N
+M10770,2026-06-09,youtube,shorts,term_shorts,SQLD,2026-08,미응답,36,0,0,0,0,2026-07-19,N,N,N
+M10772,2026-04-21,youtube,video,sqld_lecture,컴활 2급,2026-08,대학생,24,0,0,0,0,2026-05-18,Y,N,N
+M10777,2026-02-24,direct,none,(none),컴활 1급,2027-01,대학생,22,1,0,2,30000,2026-07-11,N,Y,N
+M10778,2026-10-15,naver,blog,sqld_blog,컴활 2급,2027-03,직장인,4,2,0,0,0,2026-11-21,Y,N,N
+M10781,2025-10-06,youtube,shorts,term_shorts,컴활 2급,2027-03,직장인,3,0,1,0,0,2026-11-29,Y,N,N
+M10784,2026-02-25,community,referral,cafe_post,정보처리기사,2027-01,대학생,12,1,0,1,15000,2026-10-26,N,N,N
+M10789,2026-09-05,newsletter,email,exam_alert,SQLD,2027-03,대학생,25,30,0,1,13000,2026-12-02,N,N,N
+M10791,2026-08-14,community,referral,cafe_post,SQLD,2026-11,직장인,7,6,0,1,13000,2026-10-10,Y,Y,N
+M10794,2026-09-21,youtube,shorts,term_shorts,SQLD,2027-01,직장인,49,7,0,0,0,2026-11-26,Y,N,N
+M10798,2025-10-31,naver,blog,sqld_blog,SQLD,미정,직장인,4,4,0,1,15000,2026-10-02,Y,Y,N
+M10800,2026-09-21,naver,blog,sqld_blog,컴활 2급,2027-04,직장인,0,6,0,2,26000,2026-12-03,Y,Y,N
+M10804,2026-10-09,community,referral,cafe_post,컴활 2급,2027-01,전직준비,5,0,0,0,0,2026-11-28,N,N,N
+M10806,2026-05-25,instagram,paid_social,cardnews_dec,미정,미정,직장인,0,0,0,0,0,2026-12-02,N,N,N
+M10810,2026-11-05,naver,blog,sqld_blog,SQLD,2027-01,대학생,9,5,1,0,0,2026-11-28,Y,Y,N
+M10813,2026-05-07,naver,cpc,sqld_search,정보처리기사,2026-07,전직준비,0,4,0,0,0,2026-06-08,Y,Y,N
+M10815,2026-02-01,naver,cpc,sqld_search,SQLD,미정,직장인,3,6,0,2,38000,2026-03-11,N,Y,N
+M10819,2025-03-09,community,referral,cafe_post,SQLD,2027-03,직장인,5,2,0,2,38000,2026-12-03,Y,N,N
+M10821,2025-07-28,youtube,video,sqld_lecture,컴활 1급,2026-04,전직준비,4,1,0,0,0,2026-03-21,N,N,N
+M10825,2025-04-19,youtube,shorts,term_shorts,컴활 2급,미정,전직준비,28,0,0,1,14000,2026-03-09,Y,Y,N
+M10827,2026-10-13,youtube,shorts,term_shorts,컴활 1급,2027-01,직장인,44,0,0,0,0,2026-10-23,Y,Y,N
+M10831,2025-03-10,youtube,shorts,term_shorts,SQLD,2025-11,대학생,23,0,0,0,0,2025-10-06,Y,N,N
+M10834,2026-10-08,instagram,paid_social,cardnews_dec,정보처리산업기사,2027-03,대학생,8,0,1,0,0,2026-11-30,Y,Y,N
+M10837,2025-04-07,naver,cpc,sqld_search,컴활 2급,2026-02,직장인,4,0,0,0,0,2025-08-13,Y,Y,N
+M10839,2026-11-10,instagram,paid_social,cardnews_dec,정보처리기사,2026-12,직장인,8,0,1,0,0,2026-11-29,Y,N,N
+M10843,2025-04-22,youtube,shorts,term_shorts,SQLD,2026-02,대학생,24,1,0,0,0,2026-01-01,Y,N,N
+M10845,2026-09-21,youtube,shorts,term_shorts,컴활 1급,2026-12,전직준비,16,0,0,0,0,2026-11-24,Y,N,N
+M10849,2026-10-27,direct,none,(none),미정,미정,직장인,12,0,1,0,0,2026-11-28,Y,Y,N
+M10851,2026-11-13,youtube,shorts,term_shorts,컴활 2급,2026-12,전직준비,12,0,0,0,0,2026-11-19,Y,Y,Y
+M10854,2026-10-01,youtube,shorts,term_shorts,SQLD,2027-03,미응답,88,0,2,0,0,2026-12-03,N,N,N
+M10858,2026-11-02,youtube,shorts,term_shorts,컴활 2급,2027-04,전직준비,29,1,1,0,0,2026-12-03,N,N,N
+M10859,2026-03-20,naver,cpc,sqld_search,컴활 1급,2026-07,직장인,3,16,0,1,15000,2026-03-21,Y,N,N
+M10862,2025-06-29,community,referral,cafe_post,SQLD,미정,전직준비,3,0,0,0,0,2026-11-12,Y,N,N
+M10867,2025-11-10,newsletter,email,exam_alert,컴활 1급,2026-11,직장인,0,0,0,1,15000,2026-09-06,N,Y,N
+M10869,2026-10-11,naver,blog,sqld_blog,컴활 2급,2027-02,대학생,8,16,0,3,36000,2026-12-01,Y,Y,N
+M10872,2026-10-27,youtube,video,sqld_lecture,컴활 2급,2027-03,전직준비,36,1,0,1,12000,2026-12-02,Y,Y,N
+M10875,2025-04-08,naver,blog,sqld_blog,정보처리산업기사,2027-02,대학생,3,2,0,0,0,2026-11-30,Y,Y,N
+M10879,2026-07-16,youtube,video,sqld_lecture,컴활 1급,2026-10,직장인,30,0,0,2,30000,2026-07-30,Y,N,N
+M10881,2025-06-10,instagram,paid_social,cardnews_dec,컴활 1급,2026-11,미응답,3,2,0,0,0,2026-09-04,Y,Y,N
+M10884,2025-12-18,direct,none,(none),컴활 2급,2026-05,대학생,9,1,0,0,0,2026-04-28,N,N,N
+M10888,2025-07-29,community,referral,cafe_post,SQLD,2026-10,직장인,2,0,0,0,0,2026-09-26,N,N,N
+M10889,2025-09-19,instagram,paid_social,cardnews_dec,SQLD,2026-02,직장인,12,1,0,0,0,2025-12-31,N,N,N
+M10892,2026-10-16,community,referral,cafe_post,컴활 1급,2026-12,대학생,19,4,0,2,30000,2026-11-04,N,Y,N
+M10897,2025-10-16,youtube,video,sqld_lecture,SQLD,2026-01,미응답,61,0,0,0,0,2025-12-25,N,N,N
+M10899,2025-06-30,newsletter,email,exam_alert,SQLD,2026-09,대학생,11,1,0,1,25000,2026-09-07,N,N,N
+M10902,2026-10-01,youtube,shorts,term_shorts,SQLD,2027-01,미응답,78,1,1,0,0,2026-12-03,Y,N,N
+M10906,2025-05-31,naver,cpc,sqld_search,컴활 2급,2026-01,대학생,9,0,0,0,0,2025-09-29,N,N,N
+M10908,2026-09-24,direct,none,(none),컴활 2급,2026-12,미응답,13,5,0,0,0,2026-10-15,N,Y,N
+M10911,2026-08-22,youtube,shorts,term_shorts,SQLD,2027-03,대학생,16,0,0,0,0,2026-11-05,N,N,N
+M10914,2025-08-27,naver,cpc,sqld_search,SQLD,미정,직장인,5,0,0,0,0,2026-02-28,Y,N,N
+M10917,2026-09-29,instagram,paid_social,cardnews_dec,SQLD,2027-01,대학생,1,0,0,0,0,2026-11-29,Y,Y,N
+M10921,2026-11-20,instagram,paid_social,cardnews_dec,미정,미정,직장인,3,5,0,0,0,2026-11-27,N,N,N
+M10923,2025-12-05,direct,none,(none),컴활 2급,2026-09,전직준비,6,4,0,0,0,2026-05-14,Y,Y,N
+M10927,2026-11-22,youtube,shorts,term_shorts,컴활 1급,미정,대학생,5,3,0,0,0,2026-11-26,Y,N,N
+M10930,2026-10-30,youtube,video,sqld_lecture,미정,미정,미응답,11,3,1,0,0,2026-12-03,Y,Y,N
+M10931,2026-09-20,newsletter,email,exam_alert,정보처리산업기사,2027-06,직장인,12,0,1,0,0,2026-12-03,Y,N,N
+M10936,2026-09-23,youtube,video,sqld_lecture,SQLD,2027-06,직장인,9,9,0,1,25000,2026-11-16,Y,Y,N
+M10939,2026-11-10,naver,blog,sqld_blog,컴활 1급,2027-01,직장인,3,5,0,1,15000,2026-12-02,Y,Y,N
+M10941,2026-10-30,youtube,shorts,term_shorts,SQLD,2027-03,대학생,23,0,1,0,0,2026-11-27,Y,Y,N
+M10945,2026-07-03,youtube,video,sqld_lecture,컴활 2급,2026-10,미응답,8,0,0,0,0,2026-08-16,Y,N,N
+M10948,2026-02-14,naver,blog,sqld_blog,미정,미정,미응답,4,0,2,0,0,2026-12-03,N,N,N
+M10950,2025-04-14,youtube,shorts,term_shorts,SQLD,2026-04,직장인,8,0,0,0,0,2026-03-17,Y,Y,N
+M10952,2025-04-23,youtube,shorts,term_shorts,컴활 1급,미정,전직준비,9,1,0,0,0,2026-10-06,Y,Y,Y
+M10957,2026-10-18,youtube,shorts,term_shorts,SQLD,미정,미응답,22,0,0,0,0,2026-11-13,Y,Y,N
+M10959,2026-05-13,youtube,shorts,term_shorts,컴활 2급,2027-01,직장인,45,1,1,0,0,2026-12-02,Y,N,N
+M10961,2026-11-07,community,referral,cafe_post,미정,미정,대학생,7,10,0,1,15000,2026-11-30,Y,Y,N
+M10964,2026-08-17,naver,blog,sqld_blog,컴활 1급,2026-09,대학생,3,1,0,3,45000,2026-08-29,N,Y,N
+M10968,2026-11-02,youtube,video,sqld_lecture,컴활 1급,2027-03,직장인,9,0,1,0,0,2026-11-28,Y,Y,Y
+M10971,2025-10-04,direct,none,(none),SQLD,2026-10,직장인,5,0,0,0,0,2026-04-21,Y,Y,N
+M10975,2026-03-13,youtube,shorts,term_shorts,SQLD,미정,직장인,78,0,0,0,0,2026-11-07,N,Y,N
+M10978,2026-11-08,direct,none,(none),컴활 1급,미정,직장인,2,6,0,1,15000,2026-12-01,Y,Y,N
+M10981,2025-09-07,youtube,shorts,term_shorts,정보처리기사,미정,미응답,81,1,0,0,0,2026-11-19,Y,N,N
+M10982,2026-11-15,instagram,paid_social,cardnews_dec,SQLD,2027-06,대학생,3,1,0,1,25000,2026-11-15,N,N,N
+M10987,2026-11-05,community,referral,cafe_post,컴활 2급,2026-12,미응답,0,0,0,1,12000,2026-12-01,Y,N,N
+M10989,2025-03-01,youtube,shorts,term_shorts,컴활 2급,2026-04,미응답,5,0,0,0,0,2025-12-11,Y,Y,N
+M10991,2026-07-25,youtube,video,sqld_lecture,정보처리기사,2027-03,대학생,16,0,1,0,0,2026-11-27,Y,Y,N
+M10996,2026-10-08,instagram,paid_social,cardnews_dec,SQLD,2027-06,대학생,0,0,0,1,13000,2026-12-02,N,N,N
+M10998,2026-05-01,youtube,shorts,term_shorts,컴활 1급,2026-08,직장인,42,0,0,0,0,2026-06-10,Y,Y,N
+M11001,2026-09-27,youtube,video,sqld_lecture,SQLD,2027-06,직장인,55,0,0,0,0,2026-12-02,Y,N,N
+M11003,2026-09-05,youtube,shorts,term_shorts,정보처리산업기사,미정,대학생,20,0,0,0,0,2026-11-30,N,N,N
+M11006,2025-06-06,direct,none,(none),SQLD,2025-09,대학생,10,0,0,0,0,2025-09-01,Y,Y,N
+M11009,2026-02-16,youtube,video,sqld_lecture,SQLD,2027-03,직장인,33,0,0,0,0,2026-11-28,N,N,N
+M11012,2026-11-06,direct,none,(none),정보처리기사,2027-02,직장인,10,2,0,2,38000,2026-12-02,Y,N,N
+M11015,2026-11-14,direct,none,(none),SQLD,2026-12,대학생,1,0,1,0,0,2026-12-02,Y,N,N
+M11018,2025-12-18,newsletter,email,exam_alert,컴활 2급,2026-11,대학생,21,0,0,0,0,2026-10-12,N,N,N
+M11023,2026-01-30,youtube,video,sqld_lecture,SQLD,2026-12,직장인,29,2,2,0,0,2026-12-03,N,Y,N
+M11026,2026-01-30,youtube,video,sqld_lecture,컴활 2급,2026-05,대학생,7,1,0,0,0,2026-02-28,Y,Y,N
+M11028,2026-09-28,naver,cpc,sqld_search,정보처리기사,2027-01,전직준비,0,9,0,2,40000,2026-11-13,Y,N,N
+M11032,2026-10-12,youtube,shorts,term_shorts,컴활 2급,미정,대학생,25,0,0,1,14000,2026-11-05,Y,N,N
+M11033,2026-11-21,youtube,video,sqld_lecture,컴활 2급,2027-01,미응답,18,0,0,0,0,2026-11-26,Y,Y,N
+M11036,2026-11-09,naver,blog,sqld_blog,정보처리기사,2027-01,직장인,7,0,0,0,0,2026-12-03,N,N,N
+M11041,2026-11-26,community,referral,cafe_post,SQLD,2027-06,대학생,3,1,1,0,0,2026-12-03,Y,N,N
+M11042,2026-05-18,naver,blog,sqld_blog,정보처리산업기사,미정,대학생,4,2,0,2,28000,2026-06-21,Y,N,N
+M11047,2026-09-28,youtube,shorts,term_shorts,미정,미정,대학생,11,3,0,2,50000,2026-11-30,Y,N,N
+M11050,2026-09-09,youtube,shorts,term_shorts,SQLD,2027-06,직장인,19,6,0,0,0,2026-11-18,Y,N,N
+M11052,2026-02-21,direct,none,(none),SQLD,2026-06,대학생,0,1,0,1,25000,2026-04-07,N,N,N
+M11055,2025-12-09,naver,blog,sqld_blog,SQLD,2027-01,직장인,0,0,0,1,13000,2026-10-03,Y,N,N
+M11058,2025-08-22,community,referral,cafe_post,SQLD,2027-01,직장인,3,6,0,1,13000,2026-12-02,Y,N,N
+M11060,2026-08-10,youtube,shorts,term_shorts,컴활 2급,2026-10,직장인,41,0,0,0,0,2026-09-03,Y,N,N
+M11064,2025-10-09,instagram,paid_social,cardnews_dec,SQLD,2027-01,직장인,8,0,0,0,0,2026-10-21,Y,N,N
+M11068,2026-10-06,naver,cpc,sqld_search,SQLD,2027-01,미응답,1,1,1,0,0,2026-11-28,N,N,N
+M11071,2026-09-27,youtube,shorts,term_shorts,SQLD,2027-04,직장인,36,0,0,0,0,2026-11-26,Y,N,N
+M11072,2026-08-28,youtube,shorts,term_shorts,컴활 2급,2027-02,직장인,109,0,1,0,0,2026-11-28,N,N,N
+M11077,2026-09-18,naver,blog,sqld_blog,컴활 1급,미정,미응답,4,10,1,1,15000,2026-11-28,N,N,N
+M11080,2026-11-12,youtube,shorts,term_shorts,SQLD,2027-02,직장인,39,3,0,0,0,2026-11-26,Y,N,N
+M11083,2025-11-10,naver,blog,sqld_blog,SQLD,2026-10,전직준비,0,2,0,1,13000,2026-09-07,Y,Y,N
+M11085,2025-07-24,naver,blog,sqld_blog,컴활 2급,2026-08,직장인,2,0,0,0,0,2026-05-29,Y,N,N
+M11089,2025-07-28,naver,cpc,sqld_search,미정,미정,직장인,5,1,0,0,0,2026-09-11,Y,N,N
+M11091,2026-01-23,youtube,shorts,term_shorts,컴활 2급,미정,대학생,14,0,0,0,0,2026-02-06,N,N,N
+M11095,2026-06-14,direct,none,(none),SQLD,2026-12,대학생,7,0,0,0,0,2026-08-26,N,Y,N
+M11098,2025-04-15,youtube,video,sqld_lecture,SQLD,미정,전직준비,18,0,0,2,40000,2026-02-09,Y,N,N
+M11101,2026-10-08,community,referral,cafe_post,SQLD,2027-02,직장인,1,0,1,0,0,2026-11-27,Y,N,N
+M11104,2025-08-27,youtube,shorts,term_shorts,컴활 2급,2026-10,직장인,15,0,0,0,0,2026-08-21,N,Y,N
+M11107,2026-03-11,youtube,shorts,term_shorts,컴활 2급,미정,대학생,180,2,0,0,0,2026-03-29,Y,Y,Y
+M11109,2026-11-29,direct,none,(none),컴활 1급,2027-03,직장인,2,1,1,0,0,2026-11-29,Y,Y,N
+M11112,2025-06-21,youtube,shorts,term_shorts,SQLD,2026-07,직장인,57,3,0,2,38000,2026-04-28,Y,Y,Y
+M11114,2025-05-22,newsletter,email,exam_alert,컴활 1급,2026-12,직장인,6,10,1,1,15000,2026-12-03,N,Y,N
+M11118,2026-05-27,instagram,paid_social,cardnews_dec,SQLD,2027-03,대학생,1,0,0,1,25000,2026-12-03,Y,Y,N
+M11120,2025-11-15,youtube,shorts,term_shorts,컴활 1급,2026-10,전직준비,14,1,0,1,15000,2026-10-11,Y,N,N
+M11123,2026-11-21,naver,blog,sqld_blog,미정,미정,대학생,5,18,1,1,15000,2026-11-28,Y,Y,N
+M11126,2025-05-13,youtube,video,sqld_lecture,컴활 1급,2026-06,대학생,4,2,0,0,0,2026-06-04,Y,N,N
+M11131,2025-07-17,direct,none,(none),SQLD,2026-04,미응답,11,0,0,0,0,2026-03-25,Y,Y,Y
+M11132,2026-10-15,youtube,shorts,term_shorts,컴활 2급,2027-01,직장인,38,0,1,0,0,2026-11-30,N,Y,N
+M11135,2026-11-13,youtube,shorts,term_shorts,SQLD,2027-01,전직준비,15,0,0,1,13000,2026-12-01,Y,N,N
+M11139,2026-06-30,youtube,video,sqld_lecture,정보처리기사,2027-03,직장인,59,1,2,0,0,2026-12-01,Y,N,N

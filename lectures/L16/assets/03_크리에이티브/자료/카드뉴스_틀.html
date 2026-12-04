@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>카드뉴스 틀 (XAMpass, 1080x1350)</title>
+<!--
+  크리에이티브팀 카드뉴스 틀. 이 파일은 고치지 않는다. 결과 폴더에 복사해서 쓴다.
+  규격: 카드 한 장 = 1080x1350 (4:5). 색과 글꼴은 비주얼가이드.md 를 따른다.
+  카드 종류: cover(표지) / body(본문) / summary(요약·저장) / cta(행동)
+  Pretendard 가 PC에 없으면 대체 글꼴로 보인다. 녹화·캡처 전에 Pretendard 설치를 확인한다.
+  PNG 로 바꾸기: 브라우저에서 열고 카드마다 캡처하거나, 변환 도구를 연결하면 SKILL 마지막 단계에 붙인다.
+-->
+<style>
+  :root {
+    --navy-900: #0f2440;
+    --navy-700: #1e3a5f;
+    --gold-500: #c9a861;
+    --gold-100: #f5ecd9;
+    --white: #ffffff;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: #8a8a8a;
+    font-family: "Pretendard", "Pretendard Variable", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+    display: flex; flex-direction: column; align-items: center; gap: 40px; padding: 40px 0;
+  }
+  .card {
+    width: 1080px; height: 1350px; position: relative; overflow: hidden;
+    padding: 120px 96px; display: flex; flex-direction: column;
+  }
+  .card .page { position: absolute; right: 96px; bottom: 72px; font-size: 28px; font-weight: 500; opacity: .7; }
+  .card .logo-slot { position: absolute; left: 96px; bottom: 64px; width: 120px; height: 44px;
+    border: 2px dashed currentColor; opacity: .35; font-size: 18px; display: flex; align-items: center; justify-content: center; }
+
+  /* 표지: 남색 배경, 큰 제목 2줄 이내 */
+  .cover { background: var(--navy-900); color: var(--white); justify-content: center; }
+  .cover .kicker { font-size: 36px; font-weight: 700; color: var(--gold-500); margin-bottom: 40px; }
+  .cover h1 { font-size: 96px; font-weight: 800; line-height: 1.2; letter-spacing: -2px; }
+  .cover .sub { font-size: 40px; font-weight: 500; margin-top: 48px; opacity: .85; }
+
+  /* 본문: 연한 금색 배경, 소제목 + 본문 */
+  .body { background: var(--gold-100); color: var(--navy-900); }
+  .body .step { font-size: 32px; font-weight: 700; color: var(--navy-700); margin-bottom: 32px; }
+  .body h2 { font-size: 72px; font-weight: 800; line-height: 1.25; letter-spacing: -1px; margin-bottom: 64px; }
+  .body p { font-size: 44px; font-weight: 500; line-height: 1.6; }
+  .body .em { color: var(--navy-900); background: linear-gradient(transparent 60%, var(--gold-500) 60%); }
+
+  /* 요약: 체크리스트 */
+  .summary { background: var(--navy-700); color: var(--white); }
+  .summary h2 { font-size: 64px; font-weight: 800; margin-bottom: 72px; }
+  .summary ul { list-style: none; }
+  .summary li { font-size: 44px; font-weight: 500; line-height: 1.5; padding: 24px 0 24px 72px; position: relative;
+    border-bottom: 2px solid rgba(255,255,255,.15); }
+  .summary li::before { content: "✓"; position: absolute; left: 0; color: var(--gold-500); font-weight: 800; }
+  .summary .save { margin-top: auto; font-size: 34px; color: var(--gold-500); font-weight: 700; }
+
+  /* 행동: 상품 연결 + CTA 한 개 */
+  .cta { background: var(--navy-900); color: var(--white); justify-content: center; align-items: flex-start; }
+  .cta h2 { font-size: 80px; font-weight: 800; line-height: 1.25; margin-bottom: 48px; }
+  .cta p { font-size: 44px; font-weight: 500; line-height: 1.6; opacity: .9; }
+  .cta .button { margin-top: 72px; background: var(--gold-500); color: var(--navy-900);
+    font-size: 44px; font-weight: 800; padding: 28px 56px; border-radius: 16px; }
+</style>
+</head>
+<body>
+
+<!-- 예시 카드 4장. 실제 카드는 이 구조를 복사해 6~8장으로 만든다. {중괄호}를 채운다. -->
+
+<section class="card cover">
+  <div class="kicker">{표지 위 작은 말: 누구를 위한 카드인지}</div>
+  <h1>{표지 제목<br>두 줄 이내}</h1>
+  <div class="sub">{넘겨 볼 이유 한 줄}</div>
+  <div class="logo-slot">LOGO</div>
+  <div class="page">1/{전체}</div>
+</section>
+
+<section class="card body">
+  <div class="step">{단계 또는 순서 표시}</div>
+  <h2>{한 장의 요점 하나}</h2>
+  <p>{본문. <span class="em">강조는 한 곳만</span>}</p>
+  <div class="page">{n}/{전체}</div>
+</section>
+
+<section class="card summary">
+  <h2>{저장해 둘 체크리스트 제목}</h2>
+  <ul>
+    <li>{항목}</li>
+    <li>{항목}</li>
+    <li>{항목}</li>
+  </ul>
+  <div class="save">{저장 유도 한 줄}</div>
+  <div class="page">{n}/{전체}</div>
+</section>
+
+<section class="card cta">
+  <h2>{행동 제목}</h2>
+  <p>{우리 상품과 연결하는 한두 줄}</p>
+  <div class="button">{CTA 한 개}</div>
+  <div class="logo-slot">LOGO</div>
+  <div class="page">{전체}/{전체}</div>
+</section>
+
+</body>
+</html>
